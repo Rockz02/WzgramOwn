@@ -9,6 +9,7 @@ aioaria2
 aioqbt
 imdbinfo
 cloudscraper
+cryptography==46.0.7
 dnspython
 fastapi
 feedparser
